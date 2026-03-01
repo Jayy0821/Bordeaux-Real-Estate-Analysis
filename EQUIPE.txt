@@ -1,0 +1,25 @@
+DIPLOME UNIVERSITAIRE
+SORBONNE DATA ANALYTICS
+
+PROMOTION 007
+Décembre 2025
+
+PROJET PYTHON AVANCE
+
+Professeur :
+ANISS Slimi
+slimi.aniss@gmail.com
+
+
+Etudiants :
+PHAN NGUYEN Jayson
+jaysonphannguyenpro@gmail.com
+BIZOT Xia
+xiabizot@free.fr
+
+
+SUJET : Analyse du marché immobilier à partir de données web scraping
+
+SECTEUR DE BORDEAUX, rayon 10 km, maisons exclusivement
+
+https://www.etreproprio.com/annonces/th.lc33063-r10.odd#list

@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+selenium
+beautifulsoup4
+requests
+streamlit
+folium
+streamlit-folium
+plotly
+geopandas
+shapely
+geopy
+scipy
+toml
